@@ -52,3 +52,9 @@ def greet_user():
     print(f"Hi {first_name} {last_name}")
 
 greet_user()
+
+
+name= "isablel "
+height= 1.75
+s= "Name: {0}, Height: {1:.2f}".format(name, height)
+print(s)    

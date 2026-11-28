@@ -1,3 +1,8 @@
+import string
+
+from Lib import re
+
+
 print ("Hello, World!")
 
 
@@ -58,3 +63,41 @@ name= "isablel "
 height= 1.75
 s= "Name: {0}, Height: {1:.2f}".format(name, height)
 print(s)    
+
+
+
+
+
+#Temprature conversion from Celsius to Fahrenheit
+
+
+temperature = input("Enter temperature (e.g. C11): ")
+
+if temperature.startswith("C"):
+    while True:
+        celsius = float(temperature[1:])
+        fahrenheit = (celsius * 9 / 5) + 32
+        print("Fahrenheit =", fahrenheit)
+        break   
+        print("Incorrect format. Please use correct prefix")
+else:
+    print("Incorrect format. Please use correct prefix")
+
+
+
+#Temprature conversion from Fahrenheit to Celsius
+
+temperature = input("Enter temperature (F11): ")
+
+if temperature.startswith("F"):
+    while True:
+        fahrenheit = float(temperature[1:])
+        celsius = (fahrenheit - 32) * 5 / 9
+        print("Celsius =", celsius)
+        break
+        print("Incorrect format. Please use correct prefix")
+else:
+    print("Incorrect format. Please use correct prefix")
+
+
+ 

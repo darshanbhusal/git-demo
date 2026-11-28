@@ -36,7 +36,19 @@ print (len(s))
 print(s.capitalize())
 print(s.split(" "))
 
+def greet_user():
 
-first_name, last_name = input(
-    "Enter your first and last name, separated by a single space: "
-).split(" ")
+    #input first and lastname
+    name= input("Enter first & last name separated by single space: ")
+
+    #find the space between first and last name, then slice the string to get first and last name separately, capitalize them and print them in a greeting message.
+    space = name.find(" ")
+
+    #capitalize first and last name
+    first_name = name[:space].capitalize()
+    last_name = name[space + 1:].capitalize()
+
+    #print first and last name in a greeting message
+    print(f"Hi {first_name} {last_name}")
+
+greet_user()
